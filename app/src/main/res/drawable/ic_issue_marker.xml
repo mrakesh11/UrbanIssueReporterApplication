@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Outer Glow/Ring -->
+    <path
+        android:fillColor="#4000B8D4"
+        android:pathData="M18,18m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" />
+    <!-- Pin Shape -->
+    <path
+        android:fillColor="#2962FF"
+        android:pathData="M18,2C12.5,2 8,6.5 8,12C8,19.5 18,34 18,34C18,34 28,19.5 28,12C28,6.5 23.5,2 18,2Z" />
+    <!-- Center Eye/Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,12m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#00B8D4"
+        android:pathData="M18,12m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>
